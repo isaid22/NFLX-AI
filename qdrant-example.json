@@ -1,0 +1,23 @@
+// --- Qdrant Web UI Visualization Snippets ---
+
+// 1. Module Clustering by File Path
+{
+  "limit": 1500,
+  "color_by": "file_path"
+}
+
+// 2. Structural Layer Analysis (Executor Focus)
+{
+  "limit": 1000,
+  "color_by": "type",
+  "filter": {
+    "must": [
+      {
+        "key": "file_path",
+        "match": {
+          "text": "executor"
+        }
+      }
+    ]
+  }
+}

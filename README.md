@@ -65,3 +65,6 @@ The system utilizes a decoupled layout engine that handles bidirectional text (R
 - **Isolation**: Memory-isolated contexts for Host and Sandbox.
 - **State Sync**: Serialized reactive proxy updates via postMessage.
 - **Dependencies**: Bundled internal libraries only.
+
+## 4. Vector Database Visualization
+- copy and paste [JSON file](qdrant-example.json) into the code panel of Qdrant dashboard visualization tab.
